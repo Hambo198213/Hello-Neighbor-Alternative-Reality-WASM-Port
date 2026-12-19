@@ -1,0 +1,1427 @@
+{
+  "exe": "C:\\Users\\Hamzah\\Desktop\\HNAR\\ProjectHNAR\\Binaries\\Win64\\ProjectHNAR-Win64-Shipping.exe",
+  "modules": {
+    "projecthnar-win64-shipping.exe": "C:\\Users\\Hamzah\\Desktop\\HNAR\\ProjectHNAR\\Binaries\\Win64\\ProjectHNAR-Win64-Shipping.exe",
+    "msvcp140.dll": "C:\\Windows\\System32\\msvcp140.dll",
+    "vcruntime140.dll": "C:\\Windows\\System32\\vcruntime140.dll",
+    "ucrtbase.dll": "C:\\Windows\\System32\\ucrtbase.dll",
+    "vcruntime140_1.dll": "C:\\Windows\\System32\\vcruntime140_1.dll",
+    "nvblastextauthoring_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Plugins\\Experimental\\BlastPlugin\\Binaries\\Win64\\NvBlastExtAuthoring_x64.dll",
+    "nvblast_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Plugins\\Experimental\\BlastPlugin\\Binaries\\Win64\\nvblast_x64.dll",
+    "nvblastglobals_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Plugins\\Experimental\\BlastPlugin\\Binaries\\Win64\\nvblastglobals_x64.dll",
+    "libvorbisfile_64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbisfile_64.dll",
+    "libogg_64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\Ogg\\Win64\\VS2015\\libogg_64.dll",
+    "libvorbis_64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbis_64.dll",
+    "apexframework_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\ApexFramework_x64.dll",
+    "pxfoundation_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\pxfoundation_x64.dll",
+    "apex_clothing_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\APEX_Clothing_x64.dll",
+    "apex_destructible_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\APEX_Destructible_x64.dll",
+    "apex_legacy_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\APEX_Legacy_x64.dll",
+    "nvcloth_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\NvCloth_x64.dll",
+    "physx3common_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\PhysX3Common_x64.dll",
+    "physx3cooking_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\PhysX3Cooking_x64.dll",
+    "physx3_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\PhysX3_x64.dll",
+    "pxpvdsdk_x64.dll": "C:\\Users\\Hamzah\\Desktop\\HNAR\\Engine\\Binaries\\ThirdParty\\PhysX3\\Win64\\VS2015\\PxPvdSDK_x64.dll"
+  },
+  "functions": 227644,
+  "imports": 2749,
+  "unsupported_total": 17994,
+  "unsupported": {
+    "VMOVAPS": 1861,
+    "VEXTRACTF128": 1725,
+    "VMOVDQA": 1186,
+    "VEXTRACTI128": 958,
+    "VPINSRW": 934,
+    "VINSERTF128": 907,
+    "VPINSRB": 697,
+    "VCMPPS": 601,
+    "VMASKMOVPS": 491,
+    "VBROADCASTSS": 422,
+    "VMOVUPS": 403,
+    "VBLENDVPS": 385,
+    "VEXTRACTI32X4": 360,
+    "VMOVDQU": 325,
+    "VPMOVSXDQ": 313,
+    "VPADDD": 301,
+    "VPADDQ": 299,
+    "VPBROADCASTD": 287,
+    "VPCMPEQD": 267,
+    "VXORPS": 240,
+    "VBLENDPS": 233,
+    "VANDNPS": 215,
+    "VMOVDQA32": 194,
+    "VSUBPS": 188,
+    "VPERMILPS": 164,
+    "VMOVQ": 161,
+    "VPEXTRQ": 160,
+    "VPBROADCASTQ": 147,
+    "VPXOR": 143,
+    "KMOVD": 137,
+    "LOOP": 135,
+    "VPMOVZXWD": 125,
+    "VPMOVZXBD": 120,
+    "VPMOVSXWD": 103,
+    "VMOVDQA64": 95,
+    "VADDPS": 91,
+    "VMULPS": 89,
+    "AESENC": 85,
+    "VPERMILPD": 84,
+    "VPMULLD": 68,
+    "VPXORD": 66,
+    "VFMADD213SD": 64,
+    "JRCXZ": 58,
+    "KXORW": 56,
+    "VANDPS": 54,
+    "KXORB": 53,
+    "VDIVPS": 51,
+    "VPSUBD": 51,
+    "IN": 45,
+    "SHLX": 44,
+    "VPCMPGTD": 43,
+    "VPAND": 42,
+    "VPCMPD": 42,
+    "AESDEC": 41,
+    "VPBLENDMD": 40,
+    "VPCMPEQW": 40,
+    "KMOVQ": 39,
+    "VFMADD213PS": 39,
+    "VPANDN": 39,
+    "VMOVDQU32": 38,
+    "VMOVNTDQ": 38,
+    "VPTESTMD": 34,
+    "OUT": 32,
+    "VPSLLD": 32,
+    "MULX": 32,
+    "KANDB": 31,
+    "OUTSD": 30,
+    "VRSQRTPS": 30,
+    "AESENCLAST": 30,
+    "VPBROADCASTW": 30,
+    "VPERM2I128": 30,
+    "VAESENC": 29,
+    "VPBROADCASTB": 28,
+    "INT1": 27,
+    "VMOVSS": 27,
+    "VPINSRD": 25,
+    "MOVQ": 24,
+    "KNOTB": 23,
+    "VMOVDQU8": 23,
+    "VPCMPEQB": 23,
+    "KTESTB": 20,
+    "LOOPE": 20,
+    "VCVTDQ2PS": 20,
+    "VMINPS": 20,
+    "VMAXPS": 19,
+    "VPMOVSXBD": 19,
+    "VPBLENDD": 18,
+    "VSQRTPS": 18,
+    "KMOVW": 17,
+    "RETF": 15,
+    "VFMADD231SD": 15,
+    "VFNMADD231PS": 14,
+    "VRSQRT14PS": 14,
+    "VPANDD": 14,
+    "ENTER": 13,
+    "VFMADD213SS": 13,
+    "VMOVAPD": 13,
+    "VPCLMULQDQ": 13,
+    "VBROADCASTF128": 12,
+    "VINSERTPS": 12,
+    "VMOVMSKPS": 12,
+    "VUCOMISS": 12,
+    "RORX": 12,
+    "VPMOVQD": 12,
+    "VFNMADD231SD": 12,
+    "VMOVDQU64": 11,
+    "VPSRLDQ": 11,
+    "KORTESTB": 10,
+    "VRCPPS": 10,
+    "PCLMULQDQ": 10,
+    "CLI": 9,
+    "LOOPNE": 9,
+    "VADDSS": 9,
+    "VGATHERDPS": 9,
+    "VMOVLHPS": 9,
+    "VPMOVZXDQ": 9,
+    "ADCX": 9,
+    "KANDNB": 8,
+    "VFNMADD213PS": 8,
+    "INSD": 8,
+    "VAESDEC": 8,
+    "VPALIGNR": 8,
+    "VBLENDMPS": 7,
+    "VBROADCASTSD": 7,
+    "AESDECLAST": 7,
+    "MOVD": 7,
+    "PUNPCKLDQ": 6,
+    "SLDT": 6,
+    "VFMSUB213PS": 6,
+    "VMULSS": 6,
+    "SHRX": 6,
+    "VINSERTI128": 6,
+    "VFNMADD213SD": 6,
+    "INSB": 5,
+    "KXNORW": 5,
+    "VAESENCLAST": 5,
+    "VEXTRACTF32X4": 4,
+    "VFMSUB213SS": 4,
+    "VPMOVB2M": 4,
+    "SHA256RNDS2": 4,
+    "VBROADCASTI128": 4,
+    "VPINSRQ": 4,
+    "VPTESTNMD": 4,
+    "STI": 3,
+    "VDIVSS": 3,
+    "VMOVSHDUP": 3,
+    "VPERMT2PS": 3,
+    "VRCP14PS": 3,
+    "AESKEYGENASSIST": 3,
+    "PXOR": 3,
+    "VBROADCASTI32X4": 3,
+    "VPCMPUD": 3,
+    "VPMADDWD": 3,
+    "VPOR": 3,
+    "VPROTD": 3,
+    "VPSRLQ": 3,
+    "VBLENDVPD": 3,
+    "VFNMADD231SS": 3,
+    "VFMADD132SD": 3,
+    "VFMSUB231SD": 3,
+    "VFMADD231PS": 2,
+    "VFMSUB231PS": 2,
+    "VPSUBW": 2,
+    "AESIMC": 2,
+    "KORB": 2,
+    "SHA1MSG1": 2,
+    "SHA1RNDS4": 2,
+    "VCVTTPS2DQ": 2,
+    "VORPS": 2,
+    "VPSRLD": 2,
+    "VPTESTNMB": 2,
+    "ADOX": 2,
+    "VPMULUDQ": 2,
+    "VPROTQ": 2,
+    "VPSLLQ": 2,
+    "VPSUBQ": 2,
+    "PHMINPOSUW": 2,
+    "VPADDW": 2,
+    "VPAVGB": 2,
+    "VPCMPGTW": 2,
+    "VPSLLDQ": 2,
+    "VFNMADD213SS": 2,
+    "VFNMADD132SD": 2,
+    "FFREEP": 1,
+    "KMOVB": 1,
+    "VCMPSS": 1,
+    "VCVTSI2SS": 1,
+    "VMOVD": 1,
+    "VPERMI2PS": 1,
+    "VSUBSS": 1,
+    "BZHI": 1,
+    "FEMMS": 1,
+    "OUTSB": 1,
+    "PADDD": 1,
+    "PSHUFW": 1,
+    "PUNPCKLWD": 1,
+    "RDRAND": 1,
+    "VPADDB": 1,
+    "WBINVD": 1,
+    "ANDN": 1,
+    "VPUNPCKLQDQ": 1,
+    "VPXORQ": 1,
+    "VPMOVZXBW": 1,
+    "VPSRLW": 1,
+    "VPMADDUBSW": 1,
+    "VMOVHPS": 1,
+    "VPBLENDVB": 1,
+    "VPUNPCKLWD": 1,
+    "VFMADD231SS": 1,
+    "VFMSUB213SD": 1,
+    "VFMSUB132SD": 1
+  },
+  "unsupported_examples": {
+    "CLI": [
+      "0x6caa2e",
+      "0x6cbb16",
+      "0x6cef03",
+      "0x6d2579",
+      "0x6e3360"
+    ],
+    "ENTER": [
+      "0x6c873d",
+      "0x6d0629",
+      "0x6fab26"
+    ],
+    "FFREEP": [
+      "0x6cbb43"
+    ],
+    "IN": [
+      "0x5ffb8d",
+      "0x6a8ce1",
+      "0x6b4f01",
+      "0x6b69bc",
+      "0x6b8493"
+    ],
+    "INSB": [
+      "0x6a915b",
+      "0x6fcab7"
+    ],
+    "INT1": [
+      "0x6a798c",
+      "0x6a7d6d",
+      "0x6a84d4",
+      "0x6a90e7",
+      "0x6aaa3f"
+    ],
+    "JRCXZ": [
+      "0x6b35bc",
+      "0x6b62fa",
+      "0x6c9c14",
+      "0x6ca69a",
+      "0x6caa24"
+    ],
+    "KANDB": [
+      "0x4aa96f",
+      "0x4aa9ba",
+      "0x4aaa08",
+      "0x5a23a8",
+      "0x5a23f0"
+    ],
+    "KANDNB": [
+      "0x5de03f",
+      "0x5e1c30"
+    ],
+    "KMOVB": [
+      "0x455bb4"
+    ],
+    "KMOVD": [
+      "0x401c60",
+      "0x401ef7",
+      "0x4c8798",
+      "0x4c8cd0",
+      "0x4ca358"
+    ],
+    "KMOVQ": [
+      "0x4c7f51",
+      "0x4c8a77",
+      "0x4c9570",
+      "0x4ca101",
+      "0x5b0530"
+    ],
+    "KNOTB": [
+      "0x4c7b20",
+      "0x4c7ffc",
+      "0x4c8610",
+      "0x4c8b22",
+      "0x4c90f0"
+    ],
+    "KORTESTB": [
+      "0x58ab59",
+      "0x5de327",
+      "0x5de46d",
+      "0x5dea73",
+      "0x5e1f07"
+    ],
+    "KTESTB": [
+      "0x4cb2e0",
+      "0x4cc70b",
+      "0x4cdab7",
+      "0x4ceec1",
+      "0x5de052"
+    ],
+    "KXNORW": [
+      "0x5de580",
+      "0x6a9c2f",
+      "0x6ab64c"
+    ],
+    "KXORB": [
+      "0x5b0964",
+      "0x5b0a10",
+      "0x6908d3",
+      "0x6a710b",
+      "0x6a71cb"
+    ],
+    "KXORW": [
+      "0x6a7100",
+      "0x6a8379",
+      "0x6a98c0",
+      "0x6aa4f5",
+      "0x6ab2e0"
+    ],
+    "LOOP": [
+      "0x6a9090",
+      "0x6aa82d",
+      "0x6ac23b",
+      "0x6b3512",
+      "0x6b3538"
+    ],
+    "LOOPE": [
+      "0x6a8a5e",
+      "0x6a8b82",
+      "0x6cbb3b",
+      "0x6cbb40",
+      "0x6cbb6e"
+    ],
+    "LOOPNE": [
+      "0x6b75aa",
+      "0x6c9ed0",
+      "0x6ca486",
+      "0x6cba65"
+    ],
+    "MOVQ": [
+      "0x6e2bf2"
+    ],
+    "OUT": [
+      "0x6aaa5d",
+      "0x6ac46b",
+      "0x6b670a",
+      "0x6b6764",
+      "0x6cacdd"
+    ],
+    "OUTSD": [
+      "0x6b5a57",
+      "0x6b6673",
+      "0x6b6681",
+      "0x6cee7a",
+      "0x6cee89"
+    ],
+    "PUNPCKLDQ": [
+      "0x6fc041",
+      "0x6ffdd4",
+      "0x702a42"
+    ],
+    "RETF": [
+      "0x6b637a",
+      "0x6b75c2",
+      "0x6cad14",
+      "0x6cafb0",
+      "0x6ceae8"
+    ],
+    "SLDT": [
+      "0x6e3acc",
+      "0x6fadec"
+    ],
+    "STI": [
+      "0x6c9c1d",
+      "0x6ca6a3"
+    ],
+    "VADDPS": [
+      "0x401d9c",
+      "0x4b43ee",
+      "0x4b4442",
+      "0x4b450a",
+      "0x4b455e"
+    ],
+    "VADDSS": [
+      "0x455125",
+      "0x455140",
+      "0x45a54e"
+    ],
+    "VANDNPS": [
+      "0x4e8a6c",
+      "0x4e8b44",
+      "0x4e8b8f",
+      "0x4e8bbe",
+      "0x4e8bfb"
+    ],
+    "VANDPS": [
+      "0x4edd04",
+      "0x4ef2c6",
+      "0x4f089a",
+      "0x4f1e9f",
+      "0x516a3c"
+    ],
+    "VBLENDMPS": [
+      "0x4c7fb2",
+      "0x4c8ad8",
+      "0x4c95d1",
+      "0x4ca160",
+      "0x5dfed8"
+    ],
+    "VBLENDVPS": [
+      "0x4e92f9",
+      "0x4e934a",
+      "0x4e9361",
+      "0x4e9d06",
+      "0x4e9d19"
+    ],
+    "VBROADCASTF128": [
+      "0x4a76b9",
+      "0x4a7c31",
+      "0x4a81c3"
+    ],
+    "VBROADCASTSD": [
+      "0x401974",
+      "0x6ccdeb"
+    ],
+    "VBROADCASTSS": [
+      "0x403f2d",
+      "0x4044b4",
+      "0x40feb0",
+      "0x40ff2b",
+      "0x41129f"
+    ],
+    "VCMPPS": [
+      "0x4aa52e",
+      "0x4aa580",
+      "0x4aa9ad",
+      "0x4aa9fb",
+      "0x4aeebb"
+    ],
+    "VCMPSS": [
+      "0x69079b"
+    ],
+    "VCVTDQ2PS": [
+      "0x6a70a2",
+      "0x6a7df3",
+      "0x6a982f",
+      "0x6ab24e",
+      "0x6b2cf6"
+    ],
+    "VCVTSI2SS": [
+      "0x69099f"
+    ],
+    "VDIVPS": [
+      "0x58455e",
+      "0x5845c1",
+      "0x5847b8",
+      "0x586505",
+      "0x586562"
+    ],
+    "VDIVSS": [
+      "0x4566de",
+      "0x45ac1a",
+      "0x45b18b"
+    ],
+    "VEXTRACTF128": [
+      "0x4048de",
+      "0x4048f2",
+      "0x404907",
+      "0x40491d",
+      "0x40496e"
+    ],
+    "VEXTRACTF32X4": [
+      "0x6aa27c",
+      "0x6abc7c"
+    ],
+    "VEXTRACTI128": [
+      "0x4af1a4",
+      "0x4af2a1",
+      "0x4af39f",
+      "0x4af49a",
+      "0x4af4bc"
+    ],
+    "VFMADD213PS": [
+      "0x4aefad",
+      "0x4af083",
+      "0x4af0dc",
+      "0x4affe0",
+      "0x4b00a9"
+    ],
+    "VFMADD213SS": [
+      "0x45516c",
+      "0x466c3a",
+      "0x467928",
+      "0x468214"
+    ],
+    "VFMADD231PS": [
+      "0x4aef59",
+      "0x4aff94"
+    ],
+    "VFMSUB213PS": [
+      "0x4ed084",
+      "0x4ee60e",
+      "0x4ef002",
+      "0x4efb91",
+      "0x4f1179"
+    ],
+    "VFMSUB213SS": [
+      "0x46c205",
+      "0x46cebb"
+    ],
+    "VFMSUB231PS": [
+      "0x468ea5",
+      "0x4f4e37"
+    ],
+    "VFNMADD213PS": [
+      "0x4aee67",
+      "0x4afeb6",
+      "0x58b0ec",
+      "0x58b468",
+      "0x58b894"
+    ],
+    "VFNMADD231PS": [
+      "0x4aee13",
+      "0x4afe6a",
+      "0x5a2075",
+      "0x5a4dd0",
+      "0x5a5895"
+    ],
+    "VGATHERDPS": [
+      "0x6b4c41",
+      "0x6b69f5",
+      "0x6b84c8"
+    ],
+    "VINSERTF128": [
+      "0x4018ba",
+      "0x403e4f",
+      "0x404791",
+      "0x4079ec",
+      "0x407efd"
+    ],
+    "VINSERTPS": [
+      "0x454f10",
+      "0x457324",
+      "0x45752b",
+      "0x457f2d",
+      "0x458177"
+    ],
+    "VMASKMOVPS": [
+      "0x4166a6",
+      "0x4166d2",
+      "0x4166e8",
+      "0x41cb95",
+      "0x41cbf7"
+    ],
+    "VMAXPS": [
+      "0x4c7a9e",
+      "0x4c7f80",
+      "0x4c858e",
+      "0x4c8aa6",
+      "0x4c906e"
+    ],
+    "VMINPS": [
+      "0x5de162",
+      "0x5de2e6",
+      "0x5de42e",
+      "0x5e1d5a",
+      "0x5e1ece"
+    ],
+    "VMOVAPD": [
+      "0x5f3a9f",
+      "0x5f76dc",
+      "0x5f7e89",
+      "0x5fb946",
+      "0x5fc233"
+    ],
+    "VMOVAPS": [
+      "0x401f61",
+      "0x4042f8",
+      "0x40432f",
+      "0x42afd0",
+      "0x42afea"
+    ],
+    "VMOVD": [
+      "0x42c01a"
+    ],
+    "VMOVDQA": [
+      "0x4aa360",
+      "0x4aea53",
+      "0x4b4c5c",
+      "0x4c8d3d",
+      "0x4c9950"
+    ],
+    "VMOVDQA32": [
+      "0x4ca9eb",
+      "0x4cb2ec",
+      "0x4cbdf2",
+      "0x4cc717",
+      "0x4cd195"
+    ],
+    "VMOVDQA64": [
+      "0x4c8810",
+      "0x4c9e50",
+      "0x4ca9a8",
+      "0x4ca9dd",
+      "0x4cb2a0"
+    ],
+    "VMOVDQU": [
+      "0x4ca601",
+      "0x4e8562",
+      "0x4e9838",
+      "0x4ee47f",
+      "0x582b4d"
+    ],
+    "VMOVDQU32": [
+      "0x4aa0a1",
+      "0x4aa2ee",
+      "0x4aa743",
+      "0x4caabf",
+      "0x4cab21"
+    ],
+    "VMOVDQU64": [
+      "0x4c7861",
+      "0x4c8368",
+      "0x4cba17"
+    ],
+    "VMOVLHPS": [
+      "0x458057",
+      "0x47bdb5",
+      "0x67b8a9",
+      "0x67bf2e",
+      "0x6b3cf2"
+    ],
+    "VMOVMSKPS": [
+      "0x58ebc5",
+      "0x5f9b4b",
+      "0x5fdc7f",
+      "0x6b612f",
+      "0x6b6c42"
+    ],
+    "VMOVSHDUP": [
+      "0x4574f3",
+      "0x457aff",
+      "0x458144"
+    ],
+    "VMOVSS": [
+      "0x42b74f",
+      "0x42c79d",
+      "0x45641f",
+      "0x4570bd",
+      "0x459f48"
+    ],
+    "VMOVUPS": [
+      "0x4019ff",
+      "0x401cf0",
+      "0x403fae",
+      "0x4043a4",
+      "0x4083d7"
+    ],
+    "VMULPS": [
+      "0x4aa4fa",
+      "0x4aa53b",
+      "0x4aa596",
+      "0x4aedb7",
+      "0x4aeeed"
+    ],
+    "VMULSS": [
+      "0x45673f",
+      "0x4599d0",
+      "0x45a55e",
+      "0x45b19f"
+    ],
+    "VPADDD": [
+      "0x4ca9bc",
+      "0x4ca9e5",
+      "0x4cb2b2",
+      "0x4cb2e6",
+      "0x4cbdca"
+    ],
+    "VPAND": [
+      "0x4e9184",
+      "0x4ea365",
+      "0x4eb5b2",
+      "0x4ec83b",
+      "0x5f6a62"
+    ],
+    "VPANDN": [
+      "0x4e9309",
+      "0x4e9323",
+      "0x4e9350",
+      "0x4ea4e3",
+      "0x4ea512"
+    ],
+    "VPBLENDD": [
+      "0x42b8f6",
+      "0x433b64",
+      "0x433d7c",
+      "0x43459f",
+      "0x5dddf2"
+    ],
+    "VPBLENDMD": [
+      "0x4ca9c2",
+      "0x4cb2b8",
+      "0x4cbdce",
+      "0x4cc6e3",
+      "0x4cd16f"
+    ],
+    "VPBROADCASTD": [
+      "0x401c2d",
+      "0x411324",
+      "0x416663",
+      "0x4aa082",
+      "0x4aa5fa"
+    ],
+    "VPCMPD": [
+      "0x6a7039",
+      "0x6a7823",
+      "0x6a8336",
+      "0x6a8b99",
+      "0x6aa9bf"
+    ],
+    "VPCMPEQD": [
+      "0x4cb378",
+      "0x4cc7a4",
+      "0x4cdb4f",
+      "0x4cef5a",
+      "0x4e8b10"
+    ],
+    "VPCMPGTD": [
+      "0x4c7f49",
+      "0x4c8a6f",
+      "0x4c9568",
+      "0x4ca0f9",
+      "0x4ec190"
+    ],
+    "VPERMI2PS": [
+      "0x45740d"
+    ],
+    "VPERMILPD": [
+      "0x454e5b",
+      "0x455ac0",
+      "0x455ca5",
+      "0x456fbc",
+      "0x457f69"
+    ],
+    "VPERMILPS": [
+      "0x407904",
+      "0x41b1ba",
+      "0x42ad7f",
+      "0x432629",
+      "0x4328ba"
+    ],
+    "VPERMT2PS": [
+      "0x42b6ae",
+      "0x459fde",
+      "0x45a214"
+    ],
+    "VPINSRB": [
+      "0x4e87ff",
+      "0x4e9011",
+      "0x4e9aba",
+      "0x4ea1e5",
+      "0x4eac1d"
+    ],
+    "VPINSRD": [
+      "0x4b3992",
+      "0x5a80dc",
+      "0x67b9a3",
+      "0x67b9c4",
+      "0x67bca5"
+    ],
+    "VPINSRW": [
+      "0x6ab8c5",
+      "0x6b363c",
+      "0x6b426f",
+      "0x6b4a2a",
+      "0x6b63bf"
+    ],
+    "VPMOVB2M": [
+      "0x5de4d2",
+      "0x5e209f",
+      "0x5e547d",
+      "0x5e6d01"
+    ],
+    "VPMOVSXBD": [
+      "0x4e89a3",
+      "0x4e916b",
+      "0x4e921a",
+      "0x4e9272",
+      "0x4e9c79"
+    ],
+    "VPMOVSXWD": [
+      "0x5f47c0",
+      "0x5f638d",
+      "0x5f66b5",
+      "0x5f6bd9",
+      "0x5f6e1e"
+    ],
+    "VPMOVZXWD": [
+      "0x4e89ca",
+      "0x4e9c9a",
+      "0x4eadba",
+      "0x5f4bc7",
+      "0x5f6a8e"
+    ],
+    "VPMULLD": [
+      "0x4aa365",
+      "0x4aa7c2",
+      "0x4aec05",
+      "0x4afc36",
+      "0x6756bb"
+    ],
+    "VPSLLD": [
+      "0x4aa1de",
+      "0x4aea62",
+      "0x5a1feb",
+      "0x5a4cd5",
+      "0x675656"
+    ],
+    "VPSUBD": [
+      "0x675640",
+      "0x6758a0",
+      "0x677810",
+      "0x6779f0",
+      "0x6a70da"
+    ],
+    "VPSUBW": [
+      "0x6cad46",
+      "0x6caf81"
+    ],
+    "VPTESTMD": [
+      "0x690843",
+      "0x69096c"
+    ],
+    "VPXOR": [
+      "0x4e8b26",
+      "0x4e9d70",
+      "0x4eaf58",
+      "0x4ec1a0",
+      "0x694041"
+    ],
+    "VPXORD": [
+      "0x4cdbdf",
+      "0x4cefee",
+      "0x6aa50d",
+      "0x6aa5f0",
+      "0x6aae60"
+    ],
+    "VRCP14PS": [
+      "0x5e0c1f",
+      "0x5e24ac",
+      "0x5e59d7"
+    ],
+    "VRCPPS": [
+      "0x407810",
+      "0x5f8029",
+      "0x5f9cdc",
+      "0x5fc3cc",
+      "0x5fdda3"
+    ],
+    "VRSQRT14PS": [
+      "0x4cadcd",
+      "0x4cb6a7",
+      "0x4cc1f7",
+      "0x4ccaec",
+      "0x4cd56d"
+    ],
+    "VRSQRTPS": [
+      "0x4ed762",
+      "0x4ee0d6",
+      "0x4eed33",
+      "0x4ef6ab",
+      "0x4f028f"
+    ],
+    "VSQRTPS": [
+      "0x58aaa0",
+      "0x58acfd",
+      "0x58e7c6",
+      "0x58ed9d",
+      "0x594d70"
+    ],
+    "VSUBPS": [
+      "0x41007e",
+      "0x4113eb",
+      "0x4152e2",
+      "0x41b3a9",
+      "0x4550df"
+    ],
+    "VSUBSS": [
+      "0x6903f2"
+    ],
+    "VUCOMISS": [
+      "0x454a2a",
+      "0x455675",
+      "0x458732",
+      "0x458de1",
+      "0x4592f6"
+    ],
+    "VXORPS": [
+      "0x42c049",
+      "0x4545f4",
+      "0x45460e",
+      "0x454a3e",
+      "0x455681"
+    ],
+    "AESDEC": [
+      "0x93302a",
+      "0x9330e0",
+      "0x933103",
+      "0x9331b3",
+      "0x9331e0"
+    ],
+    "AESDECLAST": [
+      "0x93303b",
+      "0x933b7e",
+      "0x935859",
+      "0x9359a8",
+      "0x9359fc"
+    ],
+    "AESENC": [
+      "0x932fda",
+      "0x933080",
+      "0x9330a3",
+      "0x933143",
+      "0x933170"
+    ],
+    "AESENCLAST": [
+      "0x932feb",
+      "0x9338de",
+      "0x933ea9",
+      "0x933f9d",
+      "0x93404f"
+    ],
+    "AESIMC": [
+      "0x9372e2",
+      "0x937306"
+    ],
+    "AESKEYGENASSIST": [
+      "0x93738e",
+      "0x937527",
+      "0x937643"
+    ],
+    "BZHI": [
+      "0x931941"
+    ],
+    "FEMMS": [
+      "0x938a80"
+    ],
+    "INSD": [
+      "0x8395db",
+      "0x840ec7",
+      "0x8455d9",
+      "0x883561",
+      "0x88450f"
+    ],
+    "KMOVW": [
+      "0x71972b",
+      "0x719932",
+      "0x71bfc0",
+      "0x71c0d5",
+      "0x71c67b"
+    ],
+    "KORB": [
+      "0x8ffdcd",
+      "0x90089f"
+    ],
+    "MOVD": [
+      "0x8d13e1"
+    ],
+    "OUTSB": [
+      "0x859d09"
+    ],
+    "PADDD": [
+      "0x8dc023"
+    ],
+    "PCLMULQDQ": [
+      "0x93964b",
+      "0x939887",
+      "0x9399e5",
+      "0x939aa0",
+      "0x939c25"
+    ],
+    "PSHUFW": [
+      "0x8d0d12"
+    ],
+    "PUNPCKLWD": [
+      "0x8d6bab"
+    ],
+    "PXOR": [
+      "0x8cead8",
+      "0x8d0d2a"
+    ],
+    "RDRAND": [
+      "0x931eff"
+    ],
+    "RORX": [
+      "0x93ef11",
+      "0x93f597",
+      "0x93ef11",
+      "0x93f597",
+      "0x9475a0"
+    ],
+    "SHA1MSG1": [
+      "0x945454",
+      "0x945454"
+    ],
+    "SHA1RNDS4": [
+      "0x94bcf8",
+      "0x94bcf8"
+    ],
+    "SHA256RNDS2": [
+      "0x93c31b",
+      "0x93c31b",
+      "0x959b4f",
+      "0x959b4f"
+    ],
+    "SHLX": [
+      "0x92fbb3",
+      "0x93008d",
+      "0x93035c"
+    ],
+    "SHRX": [
+      "0x930bff",
+      "0x931174",
+      "0x9318fe",
+      "0x931920"
+    ],
+    "VAESDEC": [
+      "0x951f00",
+      "0x952229",
+      "0x952285",
+      "0x9522df",
+      "0x951f00"
+    ],
+    "VAESENC": [
+      "0x937fff",
+      "0x93804b",
+      "0x938100",
+      "0x938460",
+      "0x938494"
+    ],
+    "VAESENCLAST": [
+      "0x942d9b",
+      "0x94315c",
+      "0x9434b7",
+      "0x943844",
+      "0x9439ef"
+    ],
+    "VBLENDPS": [
+      "0x785003",
+      "0x785028",
+      "0x785176",
+      "0x78519e",
+      "0x7851c5"
+    ],
+    "VBROADCASTI128": [
+      "0x9637aa",
+      "0x9646fc",
+      "0x9646fc",
+      "0x965471"
+    ],
+    "VBROADCASTI32X4": [
+      "0x96437c",
+      "0x96437c",
+      "0x9649d1"
+    ],
+    "VCVTTPS2DQ": [
+      "0x8e9a60",
+      "0x8ea678"
+    ],
+    "VEXTRACTI32X4": [
+      "0x7179b5",
+      "0x71b7a0",
+      "0x71bd3a",
+      "0x71bfd6",
+      "0x71c05f"
+    ],
+    "VINSERTI128": [
+      "0x948172",
+      "0x948172"
+    ],
+    "VMOVQ": [
+      "0x71cfd6",
+      "0x71d02d",
+      "0x71d095",
+      "0x71d0ec",
+      "0x71de8c"
+    ],
+    "VORPS": [
+      "0x90fdc6",
+      "0x911877"
+    ],
+    "VPADDB": [
+      "0x85a495"
+    ],
+    "VPADDQ": [
+      "0x717c9c",
+      "0x717eaf",
+      "0x718045",
+      "0x71827d",
+      "0x718600"
+    ],
+    "VPALIGNR": [
+      "0x93e655",
+      "0x93e655",
+      "0x9475c0",
+      "0x947bc0",
+      "0x9475c0"
+    ],
+    "VPANDD": [
+      "0x717a4a",
+      "0x7192c3",
+      "0x71a006",
+      "0x71b2c0",
+      "0x71c44b"
+    ],
+    "VPBROADCASTB": [
+      "0x71e46b",
+      "0x722d16",
+      "0x724725",
+      "0x724c64",
+      "0x72923d"
+    ],
+    "VPBROADCASTQ": [
+      "0x717767",
+      "0x7191f9",
+      "0x71932a",
+      "0x71978c",
+      "0x71986a"
+    ],
+    "VPBROADCASTW": [
+      "0x71e2b4",
+      "0x722bf1",
+      "0x72465c",
+      "0x7249c4",
+      "0x72910e"
+    ],
+    "VPCLMULQDQ": [
+      "0x937ce5",
+      "0x938738",
+      "0x93a073",
+      "0x93a0f3",
+      "0x93a26e"
+    ],
+    "VPCMPUD": [
+      "0x71b3f7",
+      "0x722008",
+      "0x728536"
+    ],
+    "VPEXTRQ": [
+      "0x71cfea",
+      "0x71d041",
+      "0x71d0a9",
+      "0x71d100",
+      "0x71dea0"
+    ],
+    "VPINSRQ": [
+      "0x954d8e",
+      "0x954eb6",
+      "0x955875",
+      "0x955fe6"
+    ],
+    "VPMADDWD": [
+      "0x746bba",
+      "0x74ea27",
+      "0x7563f8"
+    ],
+    "VPMOVQD": [
+      "0x8389ee",
+      "0x838e20",
+      "0x838ed7",
+      "0x8394fa",
+      "0x8395c7"
+    ],
+    "VPMOVSXDQ": [
+      "0x7179d8",
+      "0x717bc7",
+      "0x717c8d",
+      "0x717cd2",
+      "0x717ea0"
+    ],
+    "VPMOVZXBD": [
+      "0x7179af",
+      "0x7179f4",
+      "0x7181b9",
+      "0x7182a6",
+      "0x718b29"
+    ],
+    "VPMOVZXDQ": [
+      "0x71b45c",
+      "0x71c20a",
+      "0x722081",
+      "0x722e53",
+      "0x72859b"
+    ],
+    "VPOR": [
+      "0x85a57f",
+      "0x9058fc",
+      "0x906539"
+    ],
+    "VPROTD": [
+      "0x952b58",
+      "0x963140",
+      "0x963140"
+    ],
+    "VPSRLD": [
+      "0x83c601",
+      "0x859d31"
+    ],
+    "VPTESTNMB": [
+      "0x8ffd14",
+      "0x900802"
+    ],
+    "VPTESTNMD": [
+      "0x7200e2",
+      "0x720bc0",
+      "0x726686",
+      "0x7270a7"
+    ],
+    "WBINVD": [
+      "0x88874d"
+    ],
+    "ADCX": [
+      "0x970100",
+      "0x970100",
+      "0x974880",
+      "0x975188",
+      "0x9752b3"
+    ],
+    "ADOX": [
+      "0x9753b2",
+      "0x97547a"
+    ],
+    "ANDN": [
+      "0x975820"
+    ],
+    "MULX": [
+      "0x97004f",
+      "0x9701f5",
+      "0x9702e0",
+      "0x97004f",
+      "0x9701f5"
+    ],
+    "VPMULUDQ": [
+      "0x967be0",
+      "0x967be0"
+    ],
+    "VPROTQ": [
+      "0x96b161",
+      "0x96b161"
+    ],
+    "VPSLLQ": [
+      "0x9684ce",
+      "0x9689f2"
+    ],
+    "VPSRLQ": [
+      "0x967e12",
+      "0x967e12",
+      "0x971500"
+    ],
+    "VPSUBQ": [
+      "0x968138",
+      "0x968138"
+    ],
+    "VPUNPCKLQDQ": [
+      "0x9686a2"
+    ],
+    "VPXORQ": [
+      "0x96858e"
+    ],
+    "VPERM2I128": [
+      "0xa022e3",
+      "0xa027e3",
+      "0xa02caa",
+      "0xa031c3",
+      "0xa0368a"
+    ],
+    "VMOVNTDQ": [
+      "0xa087ac",
+      "0xa08b6c",
+      "0xa08f09",
+      "0xa092ac",
+      "0xa09649"
+    ],
+    "VPCMPEQW": [
+      "0xa0a368"
+    ],
+    "VPMOVZXBW": [
+      "0xa0f17a"
+    ],
+    "VPSRLW": [
+      "0xa0a253"
+    ],
+    "PHMINPOSUW": [
+      "0x365a031",
+      "0x365a15c"
+    ],
+    "VPADDW": [
+      "0x3864cee",
+      "0x386554d"
+    ],
+    "VPMADDUBSW": [
+      "0x3850c4a"
+    ],
+    "VMOVHPS": [
+      "0x387c2a5"
+    ],
+    "VPAVGB": [
+      "0x3869fe0",
+      "0x386a7d9"
+    ],
+    "VPBLENDVB": [
+      "0x389712e"
+    ],
+    "VPCMPGTW": [
+      "0x386a47f",
+      "0x386abc6"
+    ],
+    "VPSLLDQ": [
+      "0x387f9ca",
+      "0x387fadd"
+    ],
+    "VPSRLDQ": [
+      "0x387f476",
+      "0x387f4f9",
+      "0x387f596",
+      "0x387f619",
+      "0x387f6b6"
+    ],
+    "VPUNPCKLWD": [
+      "0x3869c27"
+    ],
+    "VMOVDQU8": [
+      "0x534c510",
+      "0x534c59b",
+      "0x534c5ab",
+      "0x534c5bb",
+      "0x534c5cb"
+    ],
+    "VPCMPEQB": [
+      "0x534e528"
+    ],
+    "VBLENDVPD": [
+      "0x53bed05",
+      "0x53beff7"
+    ],
+    "VFMADD213SD": [
+      "0x53ad279",
+      "0x53ad579",
+      "0x53aeab3",
+      "0x53b1755",
+      "0x53bed7f"
+    ],
+    "VFMADD231SD": [
+      "0x53ad2e6"
+    ],
+    "VFMADD231SS": [
+      "0x53ad06e"
+    ],
+    "VFMSUB213SD": [
+      "0x53aebdf"
+    ],
+    "VFNMADD213SD": [
+      "0x53aeb7f",
+      "0x53b1839"
+    ],
+    "VFNMADD213SS": [
+      "0x53ad032"
+    ],
+    "VFNMADD231SD": [
+      "0x53ad391",
+      "0x53ad76d",
+      "0x53aeb44"
+    ],
+    "VFNMADD231SS": [
+      "0x53ad0d1",
+      "0x53ae0f9"
+    ],
+    "VFMADD132SD": [
+      "0x540b924",
+      "0x540d06a",
+      "0x540d79c"
+    ],
+    "VFMSUB132SD": [
+      "0x540d108"
+    ],
+    "VFMSUB231SD": [
+      "0x53fea38"
+    ],
+    "VFNMADD132SD": [
+      "0x540c3c8",
+      "0x540d0ee"
+    ]
+  },
+  "missing_imports": [],
+  "seconds": 34.9
+}

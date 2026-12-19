@@ -1,0 +1,7 @@
+{
+  "renderer": "webgpu",
+  "threads": "real",
+  "opt": "-O2",
+  "mem_mb": 3072,
+  "mem64": false
+}

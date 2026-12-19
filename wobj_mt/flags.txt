@@ -1,0 +1,1 @@
+-O2 -w -mtail-call -msimd128 -sSUPPORT_LONGJMP=wasm -DUEW_WEB_GPU -IC:\Users\Hamzah\AppData\Local\Temp\_MEI000074242\runtime -IC:\Users\Hamzah\Desktop\HNAR WASM\gen -D_CRT_SECURE_NO_WARNINGS -fno-strict-aliasing -DUEW_WEBGPU -pthread -DUEW_THREADS
